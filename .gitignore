@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.env
+runs/
+input/*.mp4
+output/
+models/*.pth
+models/*.pt
+yolo11n.pt
